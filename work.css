@@ -777,16 +777,19 @@
 }
 
 .concept-card--detailing .portfolio-concept-card__visual {
-	background:
-		linear-gradient(
-			rgba(0, 0, 0, 0.06),
-			rgba(0, 0, 0, 0.68)
-		),
-		linear-gradient(
-			135deg,
-			#555a62,
-			#111318
-		);
+	/*background:
+	linear-gradient(
+	rgba(0, 0, 0, 0.06),
+	rgba(0, 0, 0, 0.68)
+	),
+	linear-gradient(
+	135deg,
+	#555a62,
+	#111318
+	);*/
+	background: url("https://i.postimg.cc/6psgV5QY/footer.png")
+	center center / cover
+	no-repeat;
 }
 
 .concept-card--grooming .portfolio-concept-card__visual {
