@@ -792,17 +792,15 @@
 	no-repeat;
 }
 
+
 .concept-card--grooming .portfolio-concept-card__visual {
-	background:
-		linear-gradient(
-			rgba(0, 11, 117, 0.05),
-			rgba(0, 11, 117, 0.32)
-		),
-		linear-gradient(
-			135deg,
-			#e76daa,
-			#7988d8
-		);
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.05),
+            rgba(0, 0, 0, 0.42)
+        ),
+        url("https://i.postimg.cc/5y0K5xTf/7d8a26d9-b959-4d76-8940-f873067a9698.png")
+        center top / cover no-repeat;
 }
 
 /* Carousel Footer */
@@ -1241,4 +1239,87 @@
 	.concept-carousel__arrow {
 		transition: none;
 	}
+}
+
+/* ===== CONCEPT CARD CONSISTENCY ===== */
+
+/* Equal overall card heights */
+.portfolio-concept-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+/* Consistent image area */
+.portfolio-concept-card__visual {
+    flex-shrink: 0;
+    min-height: 245px;
+    box-shadow: inset 0 -110px 75px -45px rgba(0, 0, 0, 0.65);
+}
+
+/* Consistent content spacing */
+.portfolio-concept-card__content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 22px;
+}
+
+/* Category labels */
+.portfolio-concept-card__type {
+    margin: 0 0 8px;
+    color: #b72b74;
+    font-size: 0.72rem;
+    font-weight: 800;
+    line-height: 1.4;
+}
+
+/* Main card headings */
+.portfolio-concept-card h3 {
+    min-height: 3.1rem;
+    margin: 0;
+    color: #000b75;
+    font-size: 1.35rem;
+    font-weight: 700;
+    line-height: 1.18;
+}
+
+/* Description text */
+.portfolio-concept-card__description {
+    margin: 12px 0 0;
+    color: #414550;
+    font-size: 0.85rem;
+    font-weight: 400;
+    line-height: 1.65;
+}
+
+/* Align all buttons at the bottom */
+.portfolio-concept-card__link {
+    margin-top: auto;
+    padding-top: 22px;
+    color: #b72b74;
+    font-size: 0.8rem;
+    font-weight: 800;
+}
+
+/* Improve readability over images */
+.portfolio-concept-card__visual-copy span {
+    color: #ffffff;
+}
+
+.portfolio-concept-card__visual-copy p {
+    color: #ffffff;
+    font-weight: 700;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.65);
+}
+
+/* Maintain spacing on smaller screens */
+@media (max-width: 600px) {
+    .portfolio-concept-card__content {
+        padding: 20px;
+    }
+
+    .portfolio-concept-card h3 {
+        min-height: 0;
+    }
 }
